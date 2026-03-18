@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ToeTally Zen | Custom Orthopedic Footwear</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+
+    <div class="app-container">
+        <!-- Sticky Header -->
+        <header class="navbar">
+            <div class="nav-container">
+                <a href="#" class="logo">
+                    <div class="logo-icon-placeholder">
+                        <i class="fa-solid fa-leaf"></i>
+                    </div>
+                </a>
+                <div class="nav-actions">
+                    <div class="user-profile" id="user-profile-btn">
+                        <i class="fa-solid fa-user-circle"></i>
+                    </div>
+                    <div class="cart-icon" id="cart-icon">
+                        <i class="fa-solid fa-shopping-bag"></i>
+                        <span class="cart-count" id="cart-count">0</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="cart-dropdown" id="cart-dropdown">
+                <div class="cart-items" id="cart-items">
+                    <p class="empty-cart">Your cart is empty.</p>
+                </div>
+                <div class="cart-footer">
+                    <div class="cart-total">Total: ₹<span id="cart-total-price">0</span></div>
+                    <button class="btn btn-primary btn-block" id="checkout-btn">Proceed to Checkout</button>
+                </div>
+            </div>
+        </header>
+
+        <main class="app-content">
+            <!-- Launch Banner -->
+            <div class="launch-banner">
+                <span>🚀 NEW DESIGNS LAUNCHING SOON!</span>
+            </div>
+
+            <!-- Hero Section -->
+            <section id="hero" class="hero" style="min-height: auto; padding: 1rem 0;">
+                <div class="container hero-container" style="display: block;">
+                    <div class="hero-image" style="margin-bottom: 1rem;">
+                        <img src="https://images.unsplash.com/photo-1549298916-b41d501d3772?q=80&w=2012&auto=format&fit=crop"
+                            alt="Zen Shoes" id="hero-img"
+                            style="width:100%; height: 200px; border-radius:30px; object-fit: cover;">
+                    </div>
+                    <div class="hero-content">
+                        <h1 style="font-size: 2.2rem; margin-bottom: 0.5rem;">Let Your Toes <span
+                                class="highlight">Breathe.</span></h1>
+                        <p class="brand-tag">Custom Orthopedic</p>
+                        <p class="subheadline" style="font-size: 1rem;">Experience handcrafted comfort tailored
+                            specifically to your foot shape.</p>
+                        <div class="hero-btns" style="margin-bottom: 1rem;">
+                            <a href="#products" class="btn btn-primary" style="width: 100%;">Explore Collection</a>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Product Feed -->
+            <section id="products" class="products-section" style="padding: 1rem 0;">
+                <div class="container">
+                    <h2 class="section-title">Shop The Look</h2>
+                    <div class="feed-list" id="product-list">
+                        <!-- Product 1 -->
+                        <div class="product-card" style="margin-bottom: 1.5rem; max-width: 100%;">
+                            <div class="product-image" style="height: 180px;">
+                                <img src="https://images.unsplash.com/photo-1562273138-f46be4ebdf33?q=80&w=1964&auto=format&fit=crop"
+                                    alt="Zen Air Clogs" class="prod-img" data-name="zen_air_clogs"
+                                    style="display:block;">
+                            </div>
+                            <div class="product-info">
+                                <h3>Zen Air Clogs</h3>
+                                <div class="product-bottom">
+                                    <span class="price">₹2,499</span>
+                                    <button class="btn btn-accent add-to-cart" data-id="1" data-name="Zen Air Clogs"
+                                        data-price="2499">Add</button>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- Product 2 -->
+                        <div class="product-card" style="margin-bottom: 1.5rem; max-width: 100%;">
+                            <div class="product-image" style="height: 180px;">
+                                <img src="https://images.unsplash.com/photo-1543163521-1bf539c55dd2?q=80&w=2080&auto=format&fit=crop"
+                                    alt="CloudStep Wedges" class="prod-img" data-name="cloudstep_wedges"
+                                    style="display:block;">
+                            </div>
+                            <div class="product-info">
+                                <h3>CloudStep Wedges</h3>
+                                <div class="product-bottom">
+                                    <span class="price">₹2,999</span>
+                                    <button class="btn btn-accent add-to-cart" data-id="2" data-name="CloudStep Wedges"
+                                        data-price="2999">Add</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Experience Studios -->
+            <section class="experience-centers" style="background: var(--clr-accent-light); padding: 1.5rem 0;">
+                <div class="container">
+                    <h2 class="section-title" style="margin-bottom: 1rem;">Foot Scan Studios</h2>
+                    <div class="experience-list" style="display: grid; gap: 0.8rem;">
+                        <div
+                            style="background: white; padding: 1rem; border-radius: 12px; box-shadow: var(--shadow-sm); border-left: 4px solid var(--clr-olive);">
+                            <h4 style="color: var(--clr-brown); margin-bottom: 0.2rem;">Mumbai Center</h4>
+                            <p style="font-size: 0.75rem; color: #666;">102, Zen Plaza, Bandra West</p>
+                            <p style="font-size: 0.75rem; color: #999;">Daily 10 AM - 9 PM</p>
+                        </div>
+                        <div
+                            style="background: white; padding: 1rem; border-radius: 12px; box-shadow: var(--shadow-sm); border-left: 4px solid var(--clr-olive);">
+                            <h4 style="color: var(--clr-brown); margin-bottom: 0.2rem;">Bangalore Hub</h4>
+                            <p style="font-size: 0.75rem; color: #666;">45, Indiranagar Double Road</p>
+                            <p style="font-size: 0.75rem; color: #999;">Daily 10 AM - 8 PM</p>
+                        </div>
+                        <div
+                            style="background: white; padding: 1rem; border-radius: 12px; box-shadow: var(--shadow-sm); border-left: 4px solid var(--clr-olive);">
+                            <h4 style="color: var(--clr-brown); margin-bottom: 0.2rem;">Delhi Studio</h4>
+                            <p style="font-size: 0.75rem; color: #666;">S-12, South Extension Part II</p>
+                            <p style="font-size: 0.75rem; color: #999;">Daily 11 AM - 8 PM</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <!-- Bottom Navigation -->
+        <nav class="bottom-nav">
+            <a href="#hero" class="nav-item active"><i class="fa-solid fa-house"></i><span>Home</span></a>
+            <a href="#products" class="nav-item"><i class="fa-solid fa-search"></i><span>Shop</span></a>
+            <a href="#" class="nav-item"><i class="fa-solid fa-clock-rotate-left"></i><span>Orders</span></a>
+            <a href="#" class="nav-item" id="nav-profile-btn"
+                onclick="document.getElementById('user-profile-btn').click()"><i
+                    class="fa-solid fa-user"></i><span>Profile</span></a>
+        </nav>
+
+        <!-- Modals -->
+        <div class="modal" id="user-modal">
+            <div class="modal-content" style="width: 92%; margin: 15% auto;">
+                <span class="close-modal">&times;</span>
+                <h3 id="modal-title">My Address Profiles</h3>
+                <div class="user-list" id="user-list" style="margin: 1rem 0;"></div>
+
+                <hr style="margin: 1.5rem 0;">
+
+                <div id="user-form-container">
+                    <h4 id="form-title" style="margin-bottom: 1rem;">Add New Profile</h4>
+                    <form id="add-user-form">
+                        <input type="hidden" id="edit-index" value="-1">
+                        <input type="text" id="new-user-name" placeholder="Full Name (e.g. Rahul Sharma)" required>
+                        <input type="text" id="new-user-label" placeholder="Nickname (e.g. Home)" required>
+                        <textarea id="new-user-address" placeholder="Complete Street Address" required
+                            style="height: 80px;"></textarea>
+                        <button type="submit" class="btn btn-primary btn-block" id="save-user-btn"
+                            style="margin-top: 1rem;">Save Profile</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+
+        <div class="modal" id="checkout-modal">
+            <div class="modal-content" style="width: 90%; margin: 20% auto;">
+                <span class="close-modal-checkout">&times;</span>
+                <h3>Confirm Order</h3>
+                <div id="checkout-details">
+                    <p style="font-size: 0.85rem; color: #666;">Shipping to:</p>
+                    <p id="shipping-address-display" style="font-weight: 700; font-size: 0.95rem; margin-bottom: 1rem;">
+                    </p>
+                    <div id="order-summary" style="margin: 1rem 0;"></div>
+                    <button class="btn btn-accent btn-block" id="confirm-order-btn">Confirm Payment</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
